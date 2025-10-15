@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+}
+
+/* Corpo */
+body {
+    background-color: #ffe6f0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main */
+main {
+    background-color: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(255, 192, 203, 0.5);
+    width: 90%;
+    max-width: 44rem;
+    margin-bottom: 4rem;
+}
+
+#listagem {
+    max-width: 84rem;
+}
+
+/* Formulário */
+fieldset {
+    border: 3px solid #F1B9D4;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: #ffe6ef;
+}
+
+form legend {
+    font-size: 1.8rem;
+    color: #e465a4;
+    font-weight: bold;
+    padding: 0 10px;
+    text-align: center;
+}
+
+/* Labels e inputs */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #e465a4;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ffb5cb;
+    border-radius: 10px;
+    background-color: #ffeef5;
+    color: #e465a4;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    display: block;
+}
+
+input[type="text"]:focus {
+    border-color: #e465a4;
+    box-shadow: 0 0 8px #ffb6c1;
+}
+
+/* Grupo de radio */
+.input-group {
+    margin-top: 10px;
+    display: flex;
+    align-items: baseline;
+}
+
+.input-group input[type="radio"] {
+    accent-color: #ff69b4;
+}
+
+.input-group label {
+    margin-left: 8px;
+    color: #e465a4;
+    font-weight: normal;
+}
+
+/* Botão */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #E465A4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #F1B9D4;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff0f5;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(255, 192, 203, 0.5);
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #F1B9D4;
+}
+
+th {
+    background-color: #F1B9D4;
+    color: white;
+    font-weight: bold;
+}
+
+/* para selecionar o último th filho que está dentro do tr */
+tr > th:last-child {
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #ffe6f0;
+}
+
+.gif {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.4rem;
+    width: 100%;
+}
+
+.gif img {
+    max-width: 40rem;
+}
+
+/* Header */
+header {
+    background-color: #F1B9D4;
+    padding: 2rem 0;
+    box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5);
+    width:100%;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.container-header {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 2rem;
+    font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+    text-shadow: 2px 2px 5px rgba(214, 51, 132, 0.6);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #E465A4;
+}
+
+fieldset h1 {
+    color: #e465a4;
+    text-align: center;
+}
+
+#icon img {
+    width: 5rem;
+}
+
+#icon > img:first-child {
+    width: 5rem;
+}
+
+.btn_redirecionar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.btn_redirecionar button {
+    max-width: 32%;
+    padding: 0.8rem 0;
+    margin-top: 2rem;
+}
